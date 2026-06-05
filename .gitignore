@@ -1,0 +1,5 @@
+*.log
+*.tmp
+*.bak
+codex-openai-bundled-*-backup-*/
+openai-bundled-marketplace-stable/
